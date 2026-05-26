@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300">
+</p>
+
 # 👋 Hola, soy Miguel Espinosa
 
 Soy estudiante de **Ciencia de Datos**, enfocado en construir una base sólida en programación, análisis de datos, estructuras de datos y modelos de Machine Learning. Actualmente estoy fortaleciendo mis habilidades en Python, C++, SQL y herramientas de análisis para desarrollar proyectos cada vez más completos, limpios y aplicables a problemas reales.
